@@ -1,0 +1,3516 @@
+{
+  "killstreakers": {
+    "key": "killstreaker",
+    "name": "Killstreakers",
+    "items": [
+      {
+        "id": 2002,
+        "name": "Fire Horns"
+      },
+      {
+        "id": 2003,
+        "name": "Cerebral Discharge"
+      },
+      {
+        "id": 2004,
+        "name": "Tornado"
+      },
+      {
+        "id": 2005,
+        "name": "Flames"
+      },
+      {
+        "id": 2006,
+        "name": "Singularity"
+      },
+      {
+        "id": 2007,
+        "name": "Incinerator"
+      },
+      {
+        "id": 2008,
+        "name": "Hypno-Beam"
+      }
+    ]
+  },
+  "killstreakTiers": {
+    "key": "killstreakTier",
+    "name": "Killstreak Tiers",
+    "items": [
+      {
+        "id": 0,
+        "name": "None"
+      },
+      {
+        "id": 1,
+        "name": "Standard"
+      },
+      {
+        "id": 2,
+        "name": "Specialized"
+      },
+      {
+        "id": 3,
+        "name": "Professional"
+      }
+    ]
+  },
+  "origins": {
+    "key": "origin",
+    "name": "Origins",
+    "items": [
+      {
+        "id": 17,
+        "name": "Preview Item"
+      },
+      {
+        "id": 19,
+        "name": "Periodic score reward"
+      },
+      {
+        "id": 20,
+        "name": "MvM Badge completion reward"
+      },
+      {
+        "id": 21,
+        "name": "MvM Squad surplus reward"
+      },
+      {
+        "id": 22,
+        "name": "Recipe output"
+      },
+      {
+        "id": 0,
+        "name": "Timed Drop"
+      },
+      {
+        "id": 1,
+        "name": "Achievement"
+      },
+      {
+        "id": 2,
+        "name": "Purchased"
+      },
+      {
+        "id": 3,
+        "name": "Traded"
+      },
+      {
+        "id": 4,
+        "name": "Crafted"
+      },
+      {
+        "id": 5,
+        "name": "Store Promotion"
+      },
+      {
+        "id": 6,
+        "name": "Gifted"
+      },
+      {
+        "id": 7,
+        "name": "Support Granted"
+      },
+      {
+        "id": 8,
+        "name": "Found in Crate"
+      },
+      {
+        "id": 9,
+        "name": "Earned"
+      },
+      {
+        "id": 10,
+        "name": "Third-Party Promotion"
+      },
+      {
+        "id": 11,
+        "name": "Wrapped Gift"
+      },
+      {
+        "id": 12,
+        "name": "Halloween Drop"
+      },
+      {
+        "id": 13,
+        "name": "Steam Purchase"
+      },
+      {
+        "id": 14,
+        "name": "Foreign Item"
+      },
+      {
+        "id": 15,
+        "name": "CD Key"
+      },
+      {
+        "id": 16,
+        "name": "Collection Reward"
+      },
+      {
+        "id": 18,
+        "name": "Steam Workshop Contribution"
+      },
+      {
+        "id": 23,
+        "name": "Contract Completion Reward"
+      },
+      {
+        "id": 24,
+        "name": "Trade-Up Output"
+      },
+      {
+        "id": 25,
+        "name": "Trade-Up"
+      },
+      {
+        "id": 26,
+        "name": "Viral Competitive Beta Pass Spread"
+      },
+      {
+        "id": 27,
+        "name": "CYOA Blood Money Purchase"
+      },
+      {
+        "id": 28,
+        "name": "War Paint"
+      },
+      {
+        "id": 29,
+        "name": "Untradable Free Contract Reward"
+      }
+    ]
+  },
+  "paints": {
+    "key": "paint",
+    "name": "Paints",
+    "items": [
+      {
+        "id": 5052,
+        "name": "A Color Similar to Slate",
+        "color": "#2f4f4f"
+      },
+      {
+        "id": 5031,
+        "name": "A Deep Commitment to Purple",
+        "color": "#7d4071"
+      },
+      {
+        "id": 5040,
+        "name": "A Distinctive Lack of Hue",
+        "color": "#141414"
+      },
+      {
+        "id": 5076,
+        "name": "A Mann's Mint",
+        "color": "#bcddb3"
+      },
+      {
+        "id": 5077,
+        "name": "After Eight",
+        "color": "#2d2d24"
+      },
+      {
+        "id": 5038,
+        "name": "Aged Moustache Grey",
+        "color": "#7e7e7e"
+      },
+      {
+        "id": 5063,
+        "name": "An Air of Debonair",
+        "color": "#654740"
+      },
+      {
+        "id": 5039,
+        "name": "An Extraordinary Abundance of Tinge",
+        "color": "#e6e6e6"
+      },
+      {
+        "id": 5037,
+        "name": "Australium Gold",
+        "color": "#e7b53b"
+      },
+      {
+        "id": 5062,
+        "name": "Balaclavas Are Forever",
+        "color": "#3b1f23"
+      },
+      {
+        "id": 5030,
+        "name": "Color No. 216-190-216",
+        "color": "#d8bed8"
+      },
+      {
+        "id": 5065,
+        "name": "Cream Spirit",
+        "color": "#c36c2d"
+      },
+      {
+        "id": 5056,
+        "name": "Dark Salmon Injustice",
+        "color": "#e9967a"
+      },
+      {
+        "id": 5053,
+        "name": "Drably Olive",
+        "color": "#808000"
+      },
+      {
+        "id": 5027,
+        "name": "Indubitably Green",
+        "color": "#729e42"
+      },
+      {
+        "id": 5032,
+        "name": "Mann Co. Orange",
+        "color": "#cf7336"
+      },
+      {
+        "id": 5033,
+        "name": "Muskelmannbraun",
+        "color": "#a57545"
+      },
+      {
+        "id": 5029,
+        "name": "Noble Hatter's Violet",
+        "color": "#51384a"
+      },
+      {
+        "id": 5060,
+        "name": "Operator's Overalls",
+        "color": "#483838"
+      },
+      {
+        "id": 5034,
+        "name": "Peculiarly Drab Tincture",
+        "color": "#c5af91"
+      },
+      {
+        "id": 5051,
+        "name": "Pink as Hell",
+        "color": "#ff69b4"
+      },
+      {
+        "id": 5035,
+        "name": "Radigan Conagher Brown",
+        "color": "#694d3a"
+      },
+      {
+        "id": 5046,
+        "name": "Team Spirit",
+        "color": "#b8383b"
+      },
+      {
+        "id": 5054,
+        "name": "The Bitter Taste of Defeat and Lime",
+        "color": "#32cd32"
+      },
+      {
+        "id": 5055,
+        "name": "The Color of a Gentlemann's Business Pants",
+        "color": "#f0e68c"
+      },
+      {
+        "id": 5064,
+        "name": "The Value of Teamwork",
+        "color": "#803020"
+      },
+      {
+        "id": 5061,
+        "name": "Waterlogged Lab Coat",
+        "color": "#a89a8c"
+      },
+      {
+        "id": 5036,
+        "name": "Ye Olde Rustic Colour",
+        "color": "#7c6c57"
+      },
+      {
+        "id": 5028,
+        "name": "Zepheniah's Greed",
+        "color": "#424f3b"
+      }
+    ]
+  },
+  "qualities": {
+    "key": "quality",
+    "name": "Qualities",
+    "items": [
+      {
+        "id": 14,
+        "name": "Collector's",
+        "color": "#830000"
+      },
+      {
+        "id": 7,
+        "name": "Community",
+        "color": "#70B04A"
+      },
+      {
+        "id": 15,
+        "name": "Decorated Weapon",
+        "color": "#fafafa"
+      },
+      {
+        "id": 1,
+        "name": "Genuine",
+        "color": "#4D7455"
+      },
+      {
+        "id": 13,
+        "name": "Haunted",
+        "color": "#38F3AB"
+      },
+      {
+        "id": 0,
+        "name": "Normal",
+        "color": "#B2B2B2"
+      },
+      {
+        "id": 9,
+        "name": "Self-Made",
+        "color": "#70B04A"
+      },
+      {
+        "id": 11,
+        "name": "Strange",
+        "color": "#CF6A32"
+      },
+      {
+        "id": 6,
+        "name": "Unique",
+        "color": "#FFD700"
+      },
+      {
+        "id": 5,
+        "name": "Unusual",
+        "color": "#8650AC"
+      },
+      {
+        "id": 8,
+        "name": "Valve",
+        "color": "#A50F79"
+      },
+      {
+        "id": 3,
+        "name": "Vintage",
+        "color": "#476291"
+      }
+    ]
+  },
+  "rarities": {
+    "key": "rarity",
+    "name": "Rarities",
+    "items": [
+      {
+        "id": 0,
+        "name": "Stock",
+        "color": "#6A6156"
+      },
+      {
+        "id": 1,
+        "name": "Civilian",
+        "color": "#B0C3D9"
+      },
+      {
+        "id": 2,
+        "name": "Freelance",
+        "color": "#5E98D9"
+      },
+      {
+        "id": 3,
+        "name": "Mercenary",
+        "color": "#4B69FF"
+      },
+      {
+        "id": 4,
+        "name": "Commando",
+        "color": "#8847FF"
+      },
+      {
+        "id": 5,
+        "name": "Assassin",
+        "color": "#D32CE6"
+      },
+      {
+        "id": 6,
+        "name": "Elite",
+        "color": "#EB4B4B"
+      },
+      {
+        "id": 7,
+        "name": "Immortal",
+        "color": "#E4AE39"
+      },
+      {
+        "id": 99,
+        "name": "",
+        "color": "#FFD700"
+      }
+    ]
+  },
+  "sheens": {
+    "key": "sheen",
+    "name": "Sheens",
+    "items": [
+      {
+        "id": 1,
+        "name": "Team Shine"
+      },
+      {
+        "id": 2,
+        "name": "Deadly Daffodil"
+      },
+      {
+        "id": 3,
+        "name": "Manndarin"
+      },
+      {
+        "id": 4,
+        "name": "Mean Green"
+      },
+      {
+        "id": 5,
+        "name": "Agonizing Emerald"
+      },
+      {
+        "id": 6,
+        "name": "Villainous Violet"
+      },
+      {
+        "id": 7,
+        "name": "Hot Rod"
+      }
+    ]
+  },
+  "spells": {
+    "key": "spell",
+    "name": "Spells",
+    "items": [
+      {
+        "id": "weapon-SPELL: Halloween death ghosts",
+        "spellId": "SPELL: Halloween death ghosts",
+        "name": "Exorcism",
+        "type": "weapon"
+      },
+      {
+        "id": "standard-SPELL: Halloween voice modulation",
+        "spellId": "SPELL: Halloween voice modulation",
+        "name": "Voices from Below",
+        "type": "standard"
+      },
+      {
+        "id": "weapon-SPELL: Halloween pumpkin explosions",
+        "spellId": "SPELL: Halloween pumpkin explosions",
+        "name": "Pumpkin Bombs",
+        "type": "weapon"
+      },
+      {
+        "id": "weapon-SPELL: Halloween green flames",
+        "spellId": "SPELL: Halloween green flames",
+        "name": "Halloween Fire",
+        "type": "weapon"
+      },
+      {
+        "id": "footsteps-1",
+        "spellId": "1",
+        "name": "Team Spirit Footprints",
+        "type": "footsteps",
+        "defindex": 8914,
+        "color": "#dddd00"
+      },
+      {
+        "id": "footsteps-2",
+        "spellId": "2",
+        "name": "Headless Horseshoes",
+        "type": "footsteps",
+        "defindex": 8920,
+        "color": "#8b00ff"
+      },
+      {
+        "id": "footsteps-3100495",
+        "spellId": "3100495",
+        "name": "Corpse Gray Footprints",
+        "type": "footsteps",
+        "defindex": 8916,
+        "color": "#2f4f4f"
+      },
+      {
+        "id": "footsteps-5322826",
+        "spellId": "5322826",
+        "name": "Violent Violet Footprints",
+        "type": "footsteps",
+        "defindex": 8917,
+        "color": "#ff77ff"
+      },
+      {
+        "id": "footsteps-8208497",
+        "spellId": "8208497",
+        "name": "Bruised Purple Footprints",
+        "type": "footsteps",
+        "defindex": 8919,
+        "color": "#2600ff"
+      },
+      {
+        "id": "footsteps-8421376",
+        "spellId": "8421376",
+        "name": "Gangreen Footprints",
+        "type": "footsteps",
+        "defindex": 8915,
+        "color": "#9900"
+      },
+      {
+        "id": "footsteps-13595446",
+        "spellId": "13595446",
+        "name": "Rotten Orange Footprints",
+        "type": "footsteps",
+        "defindex": 8918,
+        "color": "#ff6400"
+      },
+      {
+        "id": "paint-0",
+        "spellId": "0",
+        "name": "Die Job",
+        "type": "paint",
+        "defindex": 8901,
+        "color": "#ff"
+      },
+      {
+        "id": "paint-1",
+        "spellId": "1",
+        "name": "Chromatic Corruption",
+        "type": "paint",
+        "defindex": 8902,
+        "color": "#ff0000"
+      },
+      {
+        "id": "paint-2",
+        "spellId": "2",
+        "name": "Putrescent Pigmentation",
+        "type": "paint",
+        "defindex": 8900,
+        "color": "#ff00"
+      },
+      {
+        "id": "paint-3",
+        "spellId": "3",
+        "name": "Spectral Spectrum",
+        "type": "paint",
+        "defindex": 8903,
+        "color": "#ff7f00"
+      },
+      {
+        "id": "paint-4",
+        "spellId": "4",
+        "name": "Sinister Staining",
+        "type": "paint",
+        "defindex": 8904,
+        "color": "#ffff00"
+      }
+    ]
+  },
+  "strangeParts": {
+    "key": "strangePart",
+    "name": "Strange Parts",
+    "items": [
+      {
+        "id": 1,
+        "name": "Übers"
+      },
+      {
+        "id": 10,
+        "name": "Scouts Killed"
+      },
+      {
+        "id": 100,
+        "name": "Times Performed"
+      },
+      {
+        "id": 101,
+        "name": "Kills and Assists during Invasion Event"
+      },
+      {
+        "id": 102,
+        "name": "Kills and Assists on 2Fort Invasion"
+      },
+      {
+        "id": 103,
+        "name": "Kills and Assists on Probed"
+      },
+      {
+        "id": 104,
+        "name": "Kills and Assists on Byre"
+      },
+      {
+        "id": 105,
+        "name": "Kills and Assists on Watergate"
+      },
+      {
+        "id": 106,
+        "name": "Souls Collected"
+      },
+      {
+        "id": 107,
+        "name": "Merasmissions Completed"
+      },
+      {
+        "id": 108,
+        "name": "Halloween Transmutes Performed"
+      },
+      {
+        "id": 109,
+        "name": "Power Up Canteens Used"
+      },
+      {
+        "id": 11,
+        "name": "Snipers Killed"
+      },
+      {
+        "id": 110,
+        "name": "Contract Points Earned"
+      },
+      {
+        "id": 111,
+        "name": "Contract Points Contributed To Friends"
+      },
+      {
+        "id": 12,
+        "name": "Soldiers Killed"
+      },
+      {
+        "id": 13,
+        "name": "Demomen Killed"
+      },
+      {
+        "id": 14,
+        "name": "Heavies Killed"
+      },
+      {
+        "id": 15,
+        "name": "Pyros Killed"
+      },
+      {
+        "id": 16,
+        "name": "Spies Killed"
+      },
+      {
+        "id": 17,
+        "name": "Engineers Killed"
+      },
+      {
+        "id": 18,
+        "name": "Medics Killed"
+      },
+      {
+        "id": 19,
+        "name": "Buildings Destroyed"
+      },
+      {
+        "id": 2,
+        "name": "Kill Assists"
+      },
+      {
+        "id": 20,
+        "name": "Projectiles Reflected"
+      },
+      {
+        "id": 21,
+        "name": "Headshot Kills"
+      },
+      {
+        "id": 22,
+        "name": "Airborne Enemy Kills"
+      },
+      {
+        "id": 23,
+        "name": "Gib Kills"
+      },
+      {
+        "id": 24,
+        "name": "Buildings Sapped"
+      },
+      {
+        "id": 25,
+        "name": "Tickle Fights Won"
+      },
+      {
+        "id": 26,
+        "name": "Opponents Flattened"
+      },
+      {
+        "id": 27,
+        "name": "Kills Under A Full Moon"
+      },
+      {
+        "id": 28,
+        "name": "Dominations"
+      },
+      {
+        "id": 3,
+        "name": "Sentry Kills"
+      },
+      {
+        "id": 30,
+        "name": "Revenges"
+      },
+      {
+        "id": 31,
+        "name": "Posthumous Kills"
+      },
+      {
+        "id": 32,
+        "name": "Teammates Extinguished"
+      },
+      {
+        "id": 33,
+        "name": "Critical Kills"
+      },
+      {
+        "id": 34,
+        "name": "Kills While Explosive-Jumping"
+      },
+      {
+        "id": 36,
+        "name": "Sappers Removed"
+      },
+      {
+        "id": 37,
+        "name": "Cloaked Spies Killed"
+      },
+      {
+        "id": 38,
+        "name": "Medics Killed That Have Full ÜberCharge"
+      },
+      {
+        "id": 39,
+        "name": "Robots Destroyed"
+      },
+      {
+        "id": 4,
+        "name": "Sodden Victims"
+      },
+      {
+        "id": 40,
+        "name": "Giant Robots Destroyed"
+      },
+      {
+        "id": 44,
+        "name": "Kills While Low Health"
+      },
+      {
+        "id": 45,
+        "name": "Kills During Halloween"
+      },
+      {
+        "id": 46,
+        "name": "Robots Killed During Halloween"
+      },
+      {
+        "id": 47,
+        "name": "Defender Kills"
+      },
+      {
+        "id": 48,
+        "name": "Submerged Enemy Kills"
+      },
+      {
+        "id": 49,
+        "name": "Kills While Invuln ÜberCharged"
+      },
+      {
+        "id": 5,
+        "name": "Spies Shocked"
+      },
+      {
+        "id": 50,
+        "name": "Food Items Eaten"
+      },
+      {
+        "id": 51,
+        "name": "Banners Deployed"
+      },
+      {
+        "id": 58,
+        "name": "Seconds Cloaked"
+      },
+      {
+        "id": 59,
+        "name": "Health Dispensed to Teammates"
+      },
+      {
+        "id": 6,
+        "name": "Heads Taken"
+      },
+      {
+        "id": 60,
+        "name": "Teammates Teleported"
+      },
+      {
+        "id": 61,
+        "name": "Tanks Destroyed"
+      },
+      {
+        "id": 62,
+        "name": "Long-Distance Kills"
+      },
+      {
+        "id": 64,
+        "name": "Points Scored"
+      },
+      {
+        "id": 65,
+        "name": "Double Donks"
+      },
+      {
+        "id": 66,
+        "name": "Teammates Whipped"
+      },
+      {
+        "id": 67,
+        "name": "Kills during Victory Time"
+      },
+      {
+        "id": 68,
+        "name": "Robot Scouts Destroyed"
+      },
+      {
+        "id": 7,
+        "name": "Humiliations"
+      },
+      {
+        "id": 74,
+        "name": "Robot Spies Destroyed"
+      },
+      {
+        "id": 77,
+        "name": "Taunt Kills"
+      },
+      {
+        "id": 78,
+        "name": "Unusual-Wearing Player Kills"
+      },
+      {
+        "id": 79,
+        "name": "Burning Player Kills"
+      },
+      {
+        "id": 8,
+        "name": "Gifts Given"
+      },
+      {
+        "id": 80,
+        "name": "Killstreaks Ended"
+      },
+      {
+        "id": 81,
+        "name": "Freezecam Taunt Appearances"
+      },
+      {
+        "id": 82,
+        "name": "Damage Dealt"
+      },
+      {
+        "id": 83,
+        "name": "Fires Survived"
+      },
+      {
+        "id": 84,
+        "name": "Allied Healing Done"
+      },
+      {
+        "id": 85,
+        "name": "Point Blank Kills"
+      },
+      {
+        "id": 86,
+        "name": "Wrangled Sentry Kills"
+      },
+      {
+        "id": 87,
+        "name": "Kills"
+      },
+      {
+        "id": 88,
+        "name": "Full Health Kills"
+      },
+      {
+        "id": 89,
+        "name": "Taunting Player Kills"
+      },
+      {
+        "id": 9,
+        "name": "Deaths Feigned"
+      },
+      {
+        "id": 90,
+        "name": "Carnival Kills"
+      },
+      {
+        "id": 91,
+        "name": "Carnival Underworld Kills"
+      },
+      {
+        "id": 92,
+        "name": "Carnival Games Won"
+      },
+      {
+        "id": 93,
+        "name": "Not Crit nor MiniCrit Kills"
+      },
+      {
+        "id": 94,
+        "name": "Player Hits"
+      },
+      {
+        "id": 95,
+        "name": "Assists"
+      },
+      {
+        "id": 96,
+        "name": "Contracts Completed"
+      },
+      {
+        "id": 98,
+        "name": "Contract Points"
+      },
+      {
+        "id": 99,
+        "name": "Contract Bonus Points"
+      }
+    ]
+  },
+  "classes": {
+    "key": "class",
+    "name": "Classes",
+    "items": [
+      {
+        "id": "scout",
+        "name": "Scout"
+      },
+      {
+        "id": "soldier",
+        "name": "Soldier"
+      },
+      {
+        "id": "pyro",
+        "name": "Pyro"
+      },
+      {
+        "id": "demoman",
+        "name": "Demoman"
+      },
+      {
+        "id": "heavy",
+        "name": "Heavy"
+      },
+      {
+        "id": "engineer",
+        "name": "Engineer"
+      },
+      {
+        "id": "medic",
+        "name": "Medic"
+      },
+      {
+        "id": "sniper",
+        "name": "Sniper"
+      },
+      {
+        "id": "spy",
+        "name": "Spy"
+      }
+    ]
+  },
+  "slots": {
+    "key": "slot",
+    "name": "Slots",
+    "items": [
+      {
+        "id": "misc",
+        "name": "Cosmetic"
+      },
+      {
+        "id": "melee",
+        "name": "Melee"
+      },
+      {
+        "id": "primary",
+        "name": "Primary"
+      },
+      {
+        "id": "secondary",
+        "name": "Secondary"
+      },
+      {
+        "id": "pda",
+        "name": "PDA"
+      },
+      {
+        "id": "action",
+        "name": "Action"
+      },
+      {
+        "id": "taunt",
+        "name": "Taunt"
+      }
+    ]
+  },
+  "elevatedQualities": {
+    "key": "elevatedQuality",
+    "name": "Elevated Qualities",
+    "items": [
+      {
+        "id": 11,
+        "name": "Strange",
+        "color": "#CF6A32"
+      }
+    ]
+  },
+  "textures": {
+    "key": "texture",
+    "name": "War Paints",
+    "items": [
+      {
+        "id": 82,
+        "itemDefindex": 15156,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Airwolf"
+      },
+      {
+        "id": 232,
+        "itemDefindex": 17232,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Alien Tech"
+      },
+      {
+        "id": 252,
+        "itemDefindex": 17252,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Alpine"
+      },
+      {
+        "id": 28,
+        "itemDefindex": 15028,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "American Pastoral"
+      },
+      {
+        "id": 305,
+        "itemDefindex": 16305,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Anodized Aloha"
+      },
+      {
+        "id": 26,
+        "itemDefindex": 15026,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Antique Annihilator"
+      },
+      {
+        "id": 57,
+        "itemDefindex": 15057,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Aqua Marine"
+      },
+      {
+        "id": 60,
+        "itemDefindex": 15085,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Autumn"
+      },
+      {
+        "id": 160,
+        "itemDefindex": 16160,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Autumn Mk.II"
+      },
+      {
+        "id": 29,
+        "itemDefindex": 15029,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Backcountry Blaster"
+      },
+      {
+        "id": 12,
+        "itemDefindex": 15003,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Backwoods Boomstick"
+      },
+      {
+        "id": 112,
+        "itemDefindex": 16112,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Backwoods Boomstick Mk.II"
+      },
+      {
+        "id": 66,
+        "itemDefindex": 15111,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Balloonicorn"
+      },
+      {
+        "id": 306,
+        "itemDefindex": 16306,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Bamboo Brushed"
+      },
+      {
+        "id": 202,
+        "itemDefindex": 17202,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Bank Rolled"
+      },
+      {
+        "id": 17,
+        "itemDefindex": 15017,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Barn Burner"
+      },
+      {
+        "id": 46,
+        "itemDefindex": 15046,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Black Dahlia"
+      },
+      {
+        "id": 431,
+        "itemDefindex": 17431,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Blackout"
+      },
+      {
+        "id": 24,
+        "itemDefindex": 15024,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Blasted Bombardier"
+      },
+      {
+        "id": 81,
+        "itemDefindex": 15155,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Blitzkrieg"
+      },
+      {
+        "id": 200,
+        "itemDefindex": 17200,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Bloom Buffed"
+      },
+      {
+        "id": 69,
+        "itemDefindex": 15110,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Blue Mew"
+      },
+      {
+        "id": 33,
+        "itemDefindex": 15033,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Bogtrotter"
+      },
+      {
+        "id": 414,
+        "itemDefindex": 17414,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Bomb Carrier"
+      },
+      {
+        "id": 217,
+        "itemDefindex": 17217,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Bomber Soul"
+      },
+      {
+        "id": 64,
+        "itemDefindex": 15080,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Boneyard"
+      },
+      {
+        "id": 207,
+        "itemDefindex": 17207,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Bonk Varnished"
+      },
+      {
+        "id": 405,
+        "itemDefindex": 17405,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Bonzo Gnawed"
+      },
+      {
+        "id": 30,
+        "itemDefindex": 15030,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Bovine Blazemaker"
+      },
+      {
+        "id": 130,
+        "itemDefindex": 16130,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Bovine Blazemaker Mk.II"
+      },
+      {
+        "id": 70,
+        "itemDefindex": 15105,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Brain Candy"
+      },
+      {
+        "id": 429,
+        "itemDefindex": 17429,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Brawler's Iron"
+      },
+      {
+        "id": 55,
+        "itemDefindex": 15055,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Brick House"
+      },
+      {
+        "id": 291,
+        "itemDefindex": 17291,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Broken Bones"
+      },
+      {
+        "id": 432,
+        "itemDefindex": 17432,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Broken Record"
+      },
+      {
+        "id": 415,
+        "itemDefindex": 17415,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Business Class"
+      },
+      {
+        "id": 84,
+        "itemDefindex": 15158,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Butcher Bird"
+      },
+      {
+        "id": 220,
+        "itemDefindex": 17220,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Cabin Fevered"
+      },
+      {
+        "id": 244,
+        "itemDefindex": 17244,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Calavera Canvas"
+      },
+      {
+        "id": 258,
+        "itemDefindex": 17258,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Candy Coated"
+      },
+      {
+        "id": 211,
+        "itemDefindex": 17211,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Cardboard Boxed"
+      },
+      {
+        "id": 4,
+        "itemDefindex": 15012,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Carpet Bomber"
+      },
+      {
+        "id": 104,
+        "itemDefindex": 16104,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Carpet Bomber Mk.II"
+      },
+      {
+        "id": 410,
+        "itemDefindex": 17410,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Chilly Autumn"
+      },
+      {
+        "id": 40,
+        "itemDefindex": 15040,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Citizen Pain"
+      },
+      {
+        "id": 44,
+        "itemDefindex": 15044,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Civic Duty"
+      },
+      {
+        "id": 144,
+        "itemDefindex": 16144,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Civic Duty Mk.II"
+      },
+      {
+        "id": 39,
+        "itemDefindex": 15039,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Civil Servant"
+      },
+      {
+        "id": 139,
+        "itemDefindex": 16139,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Civil Servant Mk.II"
+      },
+      {
+        "id": 209,
+        "itemDefindex": 17209,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Clover Camo'd"
+      },
+      {
+        "id": 76,
+        "itemDefindex": 15137,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Coffin Nail"
+      },
+      {
+        "id": 283,
+        "itemDefindex": 17283,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Cookie Fortress"
+      },
+      {
+        "id": 83,
+        "itemDefindex": 15157,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Corsair"
+      },
+      {
+        "id": 225,
+        "itemDefindex": 17225,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Cosmic Calamity"
+      },
+      {
+        "id": 21,
+        "itemDefindex": 15021,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Country Crusher"
+      },
+      {
+        "id": 261,
+        "itemDefindex": 17261,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Crawlspace Critters"
+      },
+      {
+        "id": 401,
+        "itemDefindex": 17401,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Cream Corned"
+      },
+      {
+        "id": 308,
+        "itemDefindex": 16308,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Croc Dusted"
+      },
+      {
+        "id": 53,
+        "itemDefindex": 15053,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Current Event"
+      },
+      {
+        "id": 234,
+        "itemDefindex": 17234,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Damascus and Mahogany"
+      },
+      {
+        "id": 51,
+        "itemDefindex": 15051,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Dead Reckoner"
+      },
+      {
+        "id": 151,
+        "itemDefindex": 16151,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Dead Reckoner Mk.II"
+      },
+      {
+        "id": 416,
+        "itemDefindex": 17416,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Deadly Dragon"
+      },
+      {
+        "id": 263,
+        "itemDefindex": 17263,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Death Deluxe"
+      },
+      {
+        "id": 224,
+        "itemDefindex": 17224,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Dovetailed"
+      },
+      {
+        "id": 390,
+        "itemDefindex": 16390,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Dragon Slayer"
+      },
+      {
+        "id": 212,
+        "itemDefindex": 17212,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Dream Piped"
+      },
+      {
+        "id": 78,
+        "itemDefindex": 15139,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Dressed to Kill"
+      },
+      {
+        "id": 34,
+        "itemDefindex": 15034,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Earth, Sky and Fire"
+      },
+      {
+        "id": 241,
+        "itemDefindex": 17241,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Electroshocked"
+      },
+      {
+        "id": 272,
+        "itemDefindex": 17272,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Elfin Enamel"
+      },
+      {
+        "id": 265,
+        "itemDefindex": 17265,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Eyestalker"
+      },
+      {
+        "id": 205,
+        "itemDefindex": 17205,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Fire Glazed"
+      },
+      {
+        "id": 49,
+        "itemDefindex": 15049,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Flash Fryer"
+      },
+      {
+        "id": 72,
+        "itemDefindex": 15109,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Flower Power"
+      },
+      {
+        "id": 9,
+        "itemDefindex": 15005,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Forest Fire"
+      },
+      {
+        "id": 109,
+        "itemDefindex": 16109,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Forest Fire Mk.II"
+      },
+      {
+        "id": 210,
+        "itemDefindex": 17210,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Freedom Wrapped"
+      },
+      {
+        "id": 246,
+        "itemDefindex": 17246,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Frost Ornamented"
+      },
+      {
+        "id": 281,
+        "itemDefindex": 17281,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Frosty Delivery"
+      },
+      {
+        "id": 279,
+        "itemDefindex": 17279,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Frozen Aurora"
+      },
+      {
+        "id": 215,
+        "itemDefindex": 17215,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Geometrical Teams"
+      },
+      {
+        "id": 242,
+        "itemDefindex": 17242,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Ghost Town"
+      },
+      {
+        "id": 400,
+        "itemDefindex": 17400,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Ghoul Blaster"
+      },
+      {
+        "id": 253,
+        "itemDefindex": 17253,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Gift Wrapped"
+      },
+      {
+        "id": 276,
+        "itemDefindex": 17276,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Gifting Mann's Wrapping Paper"
+      },
+      {
+        "id": 270,
+        "itemDefindex": 17270,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Gingerbread Winner"
+      },
+      {
+        "id": 282,
+        "itemDefindex": 17282,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Glacial Glazed"
+      },
+      {
+        "id": 423,
+        "itemDefindex": 17423,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Gobi Glazed"
+      },
+      {
+        "id": 267,
+        "itemDefindex": 17267,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Gourdy Green"
+      },
+      {
+        "id": 425,
+        "itemDefindex": 17425,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Graphite Gripped"
+      },
+      {
+        "id": 223,
+        "itemDefindex": 17223,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Hana"
+      },
+      {
+        "id": 236,
+        "itemDefindex": 17236,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Haunted Ghosts"
+      },
+      {
+        "id": 226,
+        "itemDefindex": 17226,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Hazard Warning"
+      },
+      {
+        "id": 406,
+        "itemDefindex": 17406,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Health and Hell"
+      },
+      {
+        "id": 407,
+        "itemDefindex": 17407,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Health and Hell (Green)"
+      },
+      {
+        "id": 255,
+        "itemDefindex": 17255,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Helldriver"
+      },
+      {
+        "id": 35,
+        "itemDefindex": 15035,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Hickory Hole-Puncher"
+      },
+      {
+        "id": 79,
+        "itemDefindex": 15134,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "High Roller's"
+      },
+      {
+        "id": 18,
+        "itemDefindex": 15018,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Homemade Heater"
+      },
+      {
+        "id": 239,
+        "itemDefindex": 17239,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Horror Holiday"
+      },
+      {
+        "id": 408,
+        "itemDefindex": 17408,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Hypergon"
+      },
+      {
+        "id": 248,
+        "itemDefindex": 17248,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Igloo"
+      },
+      {
+        "id": 20,
+        "itemDefindex": 15020,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Iron Wood"
+      },
+      {
+        "id": 120,
+        "itemDefindex": 16120,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Iron Wood Mk.II"
+      },
+      {
+        "id": 230,
+        "itemDefindex": 17230,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Jazzy"
+      },
+      {
+        "id": 204,
+        "itemDefindex": 17204,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Kill Covered"
+      },
+      {
+        "id": 85,
+        "itemDefindex": 15151,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Killer Bee"
+      },
+      {
+        "id": 296,
+        "itemDefindex": 17296,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Kiln and Conquer"
+      },
+      {
+        "id": 10,
+        "itemDefindex": 15004,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "King of the Jungle"
+      },
+      {
+        "id": 310,
+        "itemDefindex": 16310,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Leopard Printed"
+      },
+      {
+        "id": 47,
+        "itemDefindex": 15047,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Lightning Rod"
+      },
+      {
+        "id": 45,
+        "itemDefindex": 15045,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Liquid Asset"
+      },
+      {
+        "id": 41,
+        "itemDefindex": 15041,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Local Hero"
+      },
+      {
+        "id": 58,
+        "itemDefindex": 15058,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Low Profile"
+      },
+      {
+        "id": 19,
+        "itemDefindex": 15019,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Lumber From Down Under"
+      },
+      {
+        "id": 63,
+        "itemDefindex": 15086,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Macabre Web"
+      },
+      {
+        "id": 163,
+        "itemDefindex": 16163,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Macabre Web Mk.II"
+      },
+      {
+        "id": 303,
+        "itemDefindex": 16303,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Macaw Masked"
+      },
+      {
+        "id": 302,
+        "itemDefindex": 16302,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Mannana Peeled"
+      },
+      {
+        "id": 5,
+        "itemDefindex": 15008,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Masked Mender"
+      },
+      {
+        "id": 105,
+        "itemDefindex": 16105,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Masked Mender Mk.II"
+      },
+      {
+        "id": 42,
+        "itemDefindex": 15042,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Mayor"
+      },
+      {
+        "id": 420,
+        "itemDefindex": 17420,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Mechanized Monster"
+      },
+      {
+        "id": 203,
+        "itemDefindex": 17203,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Merc Stained"
+      },
+      {
+        "id": 404,
+        "itemDefindex": 17404,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Metalized Soul"
+      },
+      {
+        "id": 213,
+        "itemDefindex": 17213,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Miami Element"
+      },
+      {
+        "id": 287,
+        "itemDefindex": 17287,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Misfortunate"
+      },
+      {
+        "id": 73,
+        "itemDefindex": 15099,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Mister Cuddles"
+      },
+      {
+        "id": 228,
+        "itemDefindex": 17228,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Mosaic"
+      },
+      {
+        "id": 268,
+        "itemDefindex": 17268,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Mummified Mimic"
+      },
+      {
+        "id": 297,
+        "itemDefindex": 17297,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Necromanced"
+      },
+      {
+        "id": 430,
+        "itemDefindex": 17430,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Necropolish"
+      },
+      {
+        "id": 214,
+        "itemDefindex": 17214,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Neo Tokyo"
+      },
+      {
+        "id": 289,
+        "itemDefindex": 17289,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Neon-ween"
+      },
+      {
+        "id": 14,
+        "itemDefindex": 15000,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Night Owl"
+      },
+      {
+        "id": 114,
+        "itemDefindex": 16114,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Night Owl Mk.II"
+      },
+      {
+        "id": 11,
+        "itemDefindex": 15002,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Night Terror"
+      },
+      {
+        "id": 61,
+        "itemDefindex": 15088,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Nutcracker"
+      },
+      {
+        "id": 161,
+        "itemDefindex": 16161,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Nutcracker Mk.II"
+      },
+      {
+        "id": 27,
+        "itemDefindex": 15027,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Old Country"
+      },
+      {
+        "id": 256,
+        "itemDefindex": 17256,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Organ-ically Hellraised"
+      },
+      {
+        "id": 419,
+        "itemDefindex": 17419,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Pacific Peacemaker"
+      },
+      {
+        "id": 301,
+        "itemDefindex": 16301,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Park Pigmented"
+      },
+      {
+        "id": 294,
+        "itemDefindex": 17294,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Party Phantoms"
+      },
+      {
+        "id": 273,
+        "itemDefindex": 17273,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Peppermint Swirl"
+      },
+      {
+        "id": 48,
+        "itemDefindex": 15048,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Pink Elephant"
+      },
+      {
+        "id": 427,
+        "itemDefindex": 17427,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Piranha Mania"
+      },
+      {
+        "id": 206,
+        "itemDefindex": 17206,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Pizza Polished"
+      },
+      {
+        "id": 309,
+        "itemDefindex": 16309,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Piña Polished"
+      },
+      {
+        "id": 22,
+        "itemDefindex": 15022,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Plaid Potshotter"
+      },
+      {
+        "id": 122,
+        "itemDefindex": 16122,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Plaid Potshotter Mk.II"
+      },
+      {
+        "id": 221,
+        "itemDefindex": 17221,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Polar Surprise"
+      },
+      {
+        "id": 295,
+        "itemDefindex": 17295,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Polter-Guised"
+      },
+      {
+        "id": 262,
+        "itemDefindex": 17262,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Portal Plastered"
+      },
+      {
+        "id": 292,
+        "itemDefindex": 17292,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Potent Poison"
+      },
+      {
+        "id": 3,
+        "itemDefindex": 15011,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Psychedelic Slugger"
+      },
+      {
+        "id": 62,
+        "itemDefindex": 15087,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Pumpkin Patch"
+      },
+      {
+        "id": 259,
+        "itemDefindex": 17259,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Pumpkin Pied"
+      },
+      {
+        "id": 409,
+        "itemDefindex": 17409,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Pumpkin Plastered"
+      },
+      {
+        "id": 7,
+        "itemDefindex": 15007,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Purple Range"
+      },
+      {
+        "id": 201,
+        "itemDefindex": 17201,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Quack Canvassed"
+      },
+      {
+        "id": 67,
+        "itemDefindex": 15112,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Rainbow"
+      },
+      {
+        "id": 264,
+        "itemDefindex": 17264,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Raving Dead"
+      },
+      {
+        "id": 25,
+        "itemDefindex": 15025,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Reclaimed Reanimator"
+      },
+      {
+        "id": 86,
+        "itemDefindex": 15152,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Red Bear"
+      },
+      {
+        "id": 0,
+        "itemDefindex": 15013,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Red Rock Roscoe"
+      },
+      {
+        "id": 38,
+        "itemDefindex": 15038,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Rooftop Wrangler"
+      },
+      {
+        "id": 16,
+        "itemDefindex": 15016,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Rustic Ruiner"
+      },
+      {
+        "id": 271,
+        "itemDefindex": 17271,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Saccharine Striped"
+      },
+      {
+        "id": 403,
+        "itemDefindex": 17403,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Sacred Slayer"
+      },
+      {
+        "id": 1,
+        "itemDefindex": 15014,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Sand Cannon"
+      },
+      {
+        "id": 56,
+        "itemDefindex": 15056,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Sandstone Special"
+      },
+      {
+        "id": 284,
+        "itemDefindex": 17284,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Sarsaparilla Sprayed"
+      },
+      {
+        "id": 304,
+        "itemDefindex": 16304,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Sax Waxed"
+      },
+      {
+        "id": 293,
+        "itemDefindex": 17293,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Searing Souls"
+      },
+      {
+        "id": 412,
+        "itemDefindex": 17412,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Secretly Serviced"
+      },
+      {
+        "id": 249,
+        "itemDefindex": 17249,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Seriously Snowed"
+      },
+      {
+        "id": 52,
+        "itemDefindex": 15052,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Shell Shocker"
+      },
+      {
+        "id": 23,
+        "itemDefindex": 15023,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Shot in the Dark"
+      },
+      {
+        "id": 74,
+        "itemDefindex": 15108,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Shot to Hell"
+      },
+      {
+        "id": 290,
+        "itemDefindex": 17290,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Simple Spirits"
+      },
+      {
+        "id": 286,
+        "itemDefindex": 17286,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Skull Cracked"
+      },
+      {
+        "id": 235,
+        "itemDefindex": 17235,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Skull Study"
+      },
+      {
+        "id": 413,
+        "itemDefindex": 17413,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Sky Stallion"
+      },
+      {
+        "id": 424,
+        "itemDefindex": 17424,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Sleek Greek"
+      },
+      {
+        "id": 251,
+        "itemDefindex": 17251,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Sleighin' Style"
+      },
+      {
+        "id": 43,
+        "itemDefindex": 15043,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Smalltown Bringdown"
+      },
+      {
+        "id": 143,
+        "itemDefindex": 16143,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Smalltown Bringdown Mk.II"
+      },
+      {
+        "id": 250,
+        "itemDefindex": 17250,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Smissmas Camo"
+      },
+      {
+        "id": 278,
+        "itemDefindex": 17278,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Smissmas Spycrabs"
+      },
+      {
+        "id": 391,
+        "itemDefindex": 16391,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Smissmas Sweater"
+      },
+      {
+        "id": 247,
+        "itemDefindex": 17247,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Smissmas Village"
+      },
+      {
+        "id": 245,
+        "itemDefindex": 17245,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Snow Covered"
+      },
+      {
+        "id": 275,
+        "itemDefindex": 17275,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Snow Globalization"
+      },
+      {
+        "id": 277,
+        "itemDefindex": 17277,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Snowflake Swirled"
+      },
+      {
+        "id": 50,
+        "itemDefindex": 15050,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Spark of Life"
+      },
+      {
+        "id": 237,
+        "itemDefindex": 17237,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Spectral Shimmered"
+      },
+      {
+        "id": 257,
+        "itemDefindex": 17257,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Spectrum Splattered"
+      },
+      {
+        "id": 269,
+        "itemDefindex": 17269,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Spider Season"
+      },
+      {
+        "id": 266,
+        "itemDefindex": 17266,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Spider's Cluster"
+      },
+      {
+        "id": 238,
+        "itemDefindex": 17238,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Spirit of Halloween"
+      },
+      {
+        "id": 36,
+        "itemDefindex": 15036,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Spruce Deuce"
+      },
+      {
+        "id": 71,
+        "itemDefindex": 15096,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Stabbed to Hell"
+      },
+      {
+        "id": 208,
+        "itemDefindex": 17208,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Star Crossed"
+      },
+      {
+        "id": 421,
+        "itemDefindex": 17421,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Stardust"
+      },
+      {
+        "id": 280,
+        "itemDefindex": 17280,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Starlight Serenity"
+      },
+      {
+        "id": 426,
+        "itemDefindex": 17426,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Stealth Specialist"
+      },
+      {
+        "id": 411,
+        "itemDefindex": 17411,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Steel Brushed"
+      },
+      {
+        "id": 8,
+        "itemDefindex": 15009,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Sudden Flurry"
+      },
+      {
+        "id": 402,
+        "itemDefindex": 17402,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Sunriser"
+      },
+      {
+        "id": 285,
+        "itemDefindex": 17285,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Swashbuckled"
+      },
+      {
+        "id": 68,
+        "itemDefindex": 15113,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Sweet Dreams"
+      },
+      {
+        "id": 260,
+        "itemDefindex": 17260,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Sweet Toothed"
+      },
+      {
+        "id": 15,
+        "itemDefindex": 15015,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Tartan Torpedo"
+      },
+      {
+        "id": 428,
+        "itemDefindex": 17428,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Team Charged"
+      },
+      {
+        "id": 422,
+        "itemDefindex": 17422,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Team Detail"
+      },
+      {
+        "id": 417,
+        "itemDefindex": 17417,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Team Serviced"
+      },
+      {
+        "id": 37,
+        "itemDefindex": 15037,
+        "rarity": {
+          "id": 2,
+          "name": "Freelance",
+          "color": "#5E98D9"
+        },
+        "name": "Team Sprayer"
+      },
+      {
+        "id": 59,
+        "itemDefindex": 15059,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Thunderbolt"
+      },
+      {
+        "id": 307,
+        "itemDefindex": 16307,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Tiger Buffed"
+      },
+      {
+        "id": 77,
+        "itemDefindex": 15140,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Top Shelf"
+      },
+      {
+        "id": 75,
+        "itemDefindex": 15114,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Torqued to Hell"
+      },
+      {
+        "id": 240,
+        "itemDefindex": 17240,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Totally Boned"
+      },
+      {
+        "id": 32,
+        "itemDefindex": 15032,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Treadplate Tormenter"
+      },
+      {
+        "id": 243,
+        "itemDefindex": 17243,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Tumor Toasted"
+      },
+      {
+        "id": 54,
+        "itemDefindex": 15054,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Turbine Torcher"
+      },
+      {
+        "id": 218,
+        "itemDefindex": 17218,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Uranium"
+      },
+      {
+        "id": 31,
+        "itemDefindex": 15031,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "War Room"
+      },
+      {
+        "id": 418,
+        "itemDefindex": 17418,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Warborn"
+      },
+      {
+        "id": 80,
+        "itemDefindex": 15150,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Warhawk"
+      },
+      {
+        "id": 65,
+        "itemDefindex": 15078,
+        "rarity": {
+          "id": 1,
+          "name": "Civilian",
+          "color": "#B0C3D9"
+        },
+        "name": "Wildwood"
+      },
+      {
+        "id": 254,
+        "itemDefindex": 17254,
+        "rarity": {
+          "id": 6,
+          "name": "Elite",
+          "color": "#EB4B4B"
+        },
+        "name": "Winterland Wrapped"
+      },
+      {
+        "id": 6,
+        "itemDefindex": 15006,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Woodland Warrior"
+      },
+      {
+        "id": 106,
+        "itemDefindex": 16106,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Woodland Warrior Mk.II"
+      },
+      {
+        "id": 13,
+        "itemDefindex": 15001,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Woodsy Widowmaker"
+      },
+      {
+        "id": 113,
+        "itemDefindex": 16113,
+        "rarity": {
+          "id": 3,
+          "name": "Mercenary",
+          "color": "#4B69FF"
+        },
+        "name": "Woodsy Widowmaker Mk.II"
+      },
+      {
+        "id": 2,
+        "itemDefindex": 15010,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Wrapped Reviver"
+      },
+      {
+        "id": 102,
+        "itemDefindex": 16102,
+        "rarity": {
+          "id": 4,
+          "name": "Commando",
+          "color": "#8847FF"
+        },
+        "name": "Wrapped Reviver Mk.II"
+      },
+      {
+        "id": 300,
+        "itemDefindex": 16300,
+        "rarity": {
+          "id": 5,
+          "name": "Assassin",
+          "color": "#D32CE6"
+        },
+        "name": "Yeti Coated"
+      }
+    ]
+  },
+  "wearTiers": {
+    "key": "wearTier",
+    "name": "Wear Tiers",
+    "items": [
+      {
+        "id": 1,
+        "name": "Factory New",
+        "short": "FN"
+      },
+      {
+        "id": 2,
+        "name": "Minimal Wear",
+        "short": "MW"
+      },
+      {
+        "id": 3,
+        "name": "Field-Tested",
+        "short": "FT"
+      },
+      {
+        "id": 4,
+        "name": "Well-Worn",
+        "short": "WW"
+      },
+      {
+        "id": 5,
+        "name": "Battle Scarred",
+        "short": "BS"
+      }
+    ]
+  },
+  "outputItem": {
+    "key": "outputItem",
+    "name": "Output Items",
+    "type": "itemName"
+  },
+  "targetItem": {
+    "key": "targetItem",
+    "name": "Target Items",
+    "type": "itemName"
+  }
+}
